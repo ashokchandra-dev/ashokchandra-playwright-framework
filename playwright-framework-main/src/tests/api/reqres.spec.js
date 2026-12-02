@@ -22,7 +22,7 @@ test.describe.serial('Reqres API - User Flow Validation', () => {
     const response = await request.post('https://reqres.in/api/users', {
       headers,
       data: {
-        name: 'Mallikarjun',
+        name: 'Ashok',
         job: 'QA Engineer'
       }
     });
@@ -79,7 +79,7 @@ test.describe.serial('Reqres API - User Flow Validation', () => {
       {
         headers,
         data: {
-          name: 'Mallikarjun Updated',
+          name: 'Ashok Updated',
           job: 'Senior QA Engineer'
         }
       }
@@ -91,7 +91,7 @@ test.describe.serial('Reqres API - User Flow Validation', () => {
     const responseBody = await response.json();
 
     // Validate updated name
-    expect(responseBody.name).toBe('Mallikarjun Updated');
+    expect(responseBody.name).toBe('Ashok Updated');
 
     console.log('User updated successfully. Updated name:', responseBody.name);
   });
